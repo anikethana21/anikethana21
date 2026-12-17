@@ -42,7 +42,7 @@
 <br/>
 
 ```typescript
-const aniketh = {
+const anikethana = {
   identity: "Anikethana",
   location: "Bengaluru, India",
   currentAssignment: "Software Engineering Intern @ My Startup Wave",
